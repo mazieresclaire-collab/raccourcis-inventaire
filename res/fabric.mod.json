@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "raccourcis_inventaire",
+  "version": "1.0.0",
+  "name": "Raccourcis Inventaire",
+  "description": "Boutons sous l'inventaire qui envoient les commandes normales du serveur (/gts, /shop, /ps search...). Interface seulement : aucun mixin, aucune automatisation.",
+  "authors": ["Pierre-Marie"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["raccourcis.Raccourcis"] },
+  "depends": { "fabricloader": ">=0.16.10", "minecraft": "1.21.1", "java": ">=21", "fabric-screen-api-v1": "*" }
+}
